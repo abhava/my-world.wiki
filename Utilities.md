@@ -1,6 +1,6 @@
 This page will have the general hacks/learnings on various softwares/applications and their use.
 
-1.  The Update Tab is Missing From the Java Control Panel 
+1.  The Update Tab is Missing From the Java Control Panel `nl`
 Res: This can be fixed by updating the Registry via regedit
     i.  Click on Start > Run
     ii.  Type the following command and press Enter: "regedit".
