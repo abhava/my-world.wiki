@@ -24,3 +24,5 @@ Res: This can be fixed by updating the Registry via regedit
    Programs started by the command processor inherit the command processor's environment variables.
 
    Environment variables specify search paths for files, directories for temporary files, application-specific options, and other similar information.    The system maintains an environment block for each user and one for the computer. The system environment block represents environment variables for all users of the particular computer. A user's environment block represents the environment variables the system maintains for that particular user, including the set of system environment variables.
+
+   User environment variables can be viewed from Control Panel as well. The user may add, delete or modify the environment variables in the User Environment Variables for User field. These variables take precedence over system environment variables. The user path is appended to the system path.
