@@ -10,3 +10,17 @@ Res: This can be fixed by updating the Registry via regedit
     iv.  Create a DWORD (32-bit) value and named it as "EnableJavaUpdate".
          Set its value (value type - hex) to 1 to display the Update tab.
          Set its value to 0 to hide the Update tab from the Java console.
+
+2. User Variables v/s System Variables
+
+   Environment variables are 'evaluated' (i.e. they are attributed) in the following order:
+
+     System variables
+     Variables defined in autoexec.bat
+     User variables
+
+   Every process has an environment block that contains a set of environment variables and their values. There are two types of environment variables:    user environment variables (set for each user) and system environment variables (set for everyone). A child process inherits the environment variables of its parent process by default.
+
+   Programs started by the command processor inherit the command processor's environment variables.
+
+   Environment variables specify search paths for files, directories for temporary files, application-specific options, and other similar information.    The system maintains an environment block for each user and one for the computer. The system environment block represents environment variables for all users of the particular computer. A user's environment block represents the environment variables the system maintains for that particular user, including the set of system environment variables.
